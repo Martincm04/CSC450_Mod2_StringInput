@@ -1,0 +1,28 @@
+#include <iostream>
+#include <string>
+
+int main() {
+    std::cout << "=== String Input Console Application ===\n\n";
+
+    // Loop 3 times for varying string lengths
+    for (int attempt = 1; attempt <= 3; ++attempt) {
+        std::string firstInput;
+        std::string secondInput;
+
+        std::cout << "Attempt " << attempt << " of 3\n";
+
+        std::cout << "Enter the first string: ";
+        std::getline(std::cin, firstInput);
+
+        std::cout << "Enter the second string: ";
+        std::getline(std::cin, secondInput);
+
+        // Concatenate the two strings
+        std::string combined = firstInput + secondInput;
+
+        std::cout << "Concatenated result: " << combined << "\n\n";
+    }
+
+    std::cout << "Program finished. Goodbye!\n";
+    return 0;
+}
